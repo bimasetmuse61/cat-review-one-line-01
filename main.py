@@ -10,8 +10,8 @@ Deterministic, standard library only, no network, no input files.
 import os
 
 LINE = (
-    "He traded his twenties for a job title, his money for a bed I sleep "
-    "beside, and his evenings for a screen I sit on. "
+    "My human traded his twenties for a job title, his money for a bed I "
+    "sleep beside, and his evenings for a screen I sit on. "
     "Two stars; the box was five."
 )
 
